@@ -3,8 +3,14 @@
  * see commented examples below
  */
 
+@layer theme, base, vendor, components, utilities;
+
 @import "tailwindcss/index.css";
 @source "../../";
+@import "@fontsource-variable/bricolage-grotesque/index.css";
+@import "@fontsource-variable/schibsted-grotesk/index.css";
+@import "aos/dist/aos.css" layer(vendor);
+@import "swiper/swiper.css" layer(vendor);
 
 // @import "some-node-module";
 // @import "@some-company/some-node-module";

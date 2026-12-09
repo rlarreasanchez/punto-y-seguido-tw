@@ -1,0 +1,9 @@
+/**
+ * Base styles for the document
+ */
+
+@layer base {
+  body {
+    @apply bg-paper font-text text-ink;
+  }
+}
