@@ -1,0 +1,45 @@
+/**
+ * Extracted classes: patterns shared by Portada and Ponentes
+ */
+
+@layer components {
+  .card {
+    @apply rounded-2xl bg-surface shadow-md;
+  }
+
+  .page-container {
+    @apply mx-auto max-w-page;
+
+    padding-inline: clamp(1rem, 3vw, 2.5rem);
+  }
+
+  .section-heading {
+    @apply font-display font-extrabold tracking-tight text-balance;
+
+    &::after {
+      @apply ms-[0.06em] inline-block size-[0.17em] rounded-full bg-coral;
+
+      content: "";
+    }
+  }
+
+  .link-arrow {
+    @apply inline-flex items-center gap-2 font-semibold text-brand;
+
+    &::after {
+      @apply inline-block;
+
+      content: "→";
+    }
+
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      &::after {
+        @apply transition-transform duration-300;
+      }
+
+      &:hover::after {
+        @apply translate-x-1.5;
+      }
+    }
+  }
+}
