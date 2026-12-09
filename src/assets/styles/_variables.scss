@@ -10,3 +10,32 @@ $uoc-masterbrand: #73edff;
 $uoc-bg: color.scale($uoc-masterbrand, $lightness: 70%);
 
 $mqMinWidth: 420px;
+
+
+/**
+ * Tailwind theme (PEC 2 "Punto y seguido" tokens)
+ */
+@theme {
+  #{"--color-*"}: initial; /* solo existe la paleta del proyecto */
+  --color-brand: #3b21e0;
+  --color-brand-deep: #2a14b0;
+  --color-lime: #d6ff41;
+  --color-coral: #ff5a3c;
+  --color-paper: #f8f8fc;
+  --color-surface: #fff;
+  --color-tint: #ecebfe;
+  --color-ink: #12101f;
+  --color-ink-soft: #57546e;
+  --color-rule: rgb(18 16 31 / 12%);
+  --color-transparent: transparent;
+  --color-current: currentcolor;
+
+  --font-display: "Bricolage Grotesque Variable", "Arial", sans-serif;
+  --font-text: "Schibsted Grotesk Variable", "Arial", sans-serif;
+
+  --breakpoint-sm: 40rem; /* 640px */
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 64rem; /* 1024px */
+
+  --container-page: 72rem;
+}
