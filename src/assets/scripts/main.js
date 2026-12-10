@@ -3,14 +3,20 @@
  * see commented examples below
  */
 
-// import 'some-node-module';
-// import SomeModule from 'some-node-module';
+import AOS from "aos";
+
+import { initNav } from "./nav";
 
 /**
  * Write any other JavaScript below
  */
 
-+(function () {
-  const university = "UOC";
-  console.log(`Hello, ${university}!`);
-})();
+AOS.init({
+  once: true,
+  duration: 700,
+  easing: "ease-out-cubic",
+  offset: 60,
+  disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+});
+
+initNav();
