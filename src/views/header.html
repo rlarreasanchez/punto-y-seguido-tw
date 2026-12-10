@@ -1,0 +1,46 @@
+<a
+  class="absolute inset-s-4 top-0 z-10 -translate-y-full bg-lime px-4 py-2 font-semibold text-ink focus:translate-y-0"
+  href="#contenido"
+  >Saltar al contenido</a
+>
+<header
+  class="sticky inset-x-0 top-0 z-20 border-b border-rule bg-paper/80 text-brand backdrop-blur-md"
+>
+  <nav
+    class="page-container flex items-center justify-between py-3"
+    aria-label="Principal"
+  >
+    <include src="./views/logo.html"></include>
+    <button
+      class="inline-flex h-10 w-12 items-center justify-center rounded-md border border-current text-current md:hidden"
+      type="button"
+      aria-controls="menu-principal"
+      aria-expanded="false"
+      aria-label="Abrir o cerrar el menú"
+    >
+      <svg
+        class="size-5"
+        viewBox="0 0 20 20"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <path d="M3 5h14M3 10h14M3 15h14" />
+      </svg>
+    </button>
+    <div id="menu-principal" class="hidden md:block">
+      <ul class="m-0 flex list-none items-center gap-1 p-0">
+        <li>
+          <a
+            class="relative block px-3.5 py-2 text-current no-underline after:absolute after:inset-x-3.5 after:bottom-1 after:h-0.5 after:origin-center after:scale-x-0 after:rounded-sm after:bg-coral after:content-[''] motion-safe:after:transition-transform motion-safe:after:duration-300 hover:after:scale-x-100 aria-[current=page]:after:scale-x-100"
+            data-nav="ponentes"
+            href="./ponentes.html"
+            >Ponentes</a
+          >
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
