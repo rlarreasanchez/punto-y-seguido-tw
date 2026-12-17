@@ -26,7 +26,7 @@
           aria-hidden="true"
         ></span>
         <div
-          class="relative flex flex-col items-center gap-4 px-[clamp(1rem,3vw,2.5rem)] pt-4 pb-6 text-center supports-[display:grid]:grid supports-[display:grid]:grid-cols-2 supports-[display:grid]:items-stretch supports-[display:grid]:gap-3 @[48rem]:grid-cols-12 @[48rem]:gap-4 @[48rem]:[@media(min-aspect-ratio:5/4)]:min-h-[calc(100dvh-8.5rem)] @[48rem]:[@media(min-aspect-ratio:5/4)]:grid-rows-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_auto_auto]"
+          class="relative flex flex-col items-center gap-4 px-[clamp(1rem,3vw,2.5rem)] pt-22 pb-6 text-center supports-[display:grid]:grid supports-[display:grid]:grid-cols-2 supports-[display:grid]:items-stretch supports-[display:grid]:gap-3 @[48rem]:grid-cols-12 @[48rem]:gap-4 @[48rem]:[@media(min-aspect-ratio:5/4)]:min-h-[calc(100dvh-4rem)] @[48rem]:[@media(min-aspect-ratio:5/4)]:grid-rows-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_auto_auto]"
         >
           <picture
             class="order-first block aspect-square w-[min(70vw,40vh)] overflow-hidden rounded-full bg-coral supports-[display:grid]:col-span-full supports-[display:grid]:w-[min(68cqi,38dvh)] supports-[display:grid]:justify-self-center @[48rem]:col-start-5 @[48rem]:col-end-9 @[48rem]:row-start-1 @[48rem]:w-[min(32cqi,38dvh)] @[48rem]:self-center @[48rem]:[@media(min-aspect-ratio:5/4)]:row-end-4"
@@ -118,6 +118,28 @@
             Un punto no acaba nada. Cuatro días de charlas, talleres y cursos de
             escritura, y un concurso de relato para seguir escribiendo.
           </p>
+          <ul
+            class="m-0 flex w-full list-none flex-col gap-3 p-0 supports-[display:grid]:col-span-full @[48rem]:row-start-4 @[48rem]:flex-row @[48rem]:[@media(min-aspect-ratio:5/4)]:row-start-6"
+          >
+            <li class="@[48rem]:flex-1">
+              <include
+                src="./views/poster-link.html"
+                locals='{"href": "./ponentes.html", "label": "Ponentes", "note": "Quién viene a contarlo"}'
+              ></include>
+            </li>
+            <li class="@[48rem]:flex-1">
+              <include
+                src="./views/poster-link.html"
+                locals='{"href": "#agenda", "label": "Agenda", "note": "Qué ocurre cada día"}'
+              ></include>
+            </li>
+            <li class="@[48rem]:flex-1">
+              <include
+                src="./views/poster-link.html"
+                locals='{"href": "#concurso", "label": "Concurso", "note": "Tu relato, en voz alta"}'
+              ></include>
+            </li>
+          </ul>
         </div>
       </div>
     </main>
