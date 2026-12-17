@@ -24,4 +24,30 @@
   --breakpoint-lg: 64rem; /* 1024px */
 
   --container-page: 72rem;
+
+  /* Animaciones del póster (PEC 2): entrada, círculos flotantes */
+  --animate-poster-rise: poster-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-poster-pop: poster-pop 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-poster-float: poster-float 9s ease-in-out infinite;
+  --animate-poster-float-fast: poster-float 6s ease-in-out infinite;
+
+  @keyframes poster-rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.75rem);
+    }
+  }
+
+  @keyframes poster-pop {
+    from {
+      opacity: 0;
+      transform: scale(0.6);
+    }
+  }
+
+  @keyframes poster-float {
+    50% {
+      transform: translateY(-1.25rem);
+    }
+  }
 }

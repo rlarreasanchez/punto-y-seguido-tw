@@ -6,6 +6,7 @@
 import AOS from "aos";
 
 import { initNav } from "./nav";
+import { initPoster } from "./poster";
 
 /**
  * Write any other JavaScript below
@@ -20,3 +21,4 @@ AOS.init({
 });
 
 initNav();
+initPoster();
