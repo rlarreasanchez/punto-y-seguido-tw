@@ -206,6 +206,76 @@
           </button>
         </div>
       </div>
+      <section
+        class="page-container @container py-20"
+        id="agenda"
+        aria-labelledby="titulo-agenda"
+      >
+        <h2
+          class="section-heading mb-10 max-w-[22ch] text-[clamp(2.25rem,7cqi,4.5rem)] leading-[1.2] tracking-[-0.03em] text-brand"
+          id="titulo-agenda"
+        >Cuatro días para pasar de la primera frase</h2
+        >
+        <ol
+          class="m-0 flex list-none flex-col gap-8 p-0 @[56rem]:flex-row @[56rem]:gap-6"
+        >
+          <include
+            src="./views/agenda-day.html"
+            locals='{
+              "weekday": "Jueves",
+              "date": "22",
+              "dateTime": "2027-04-22",
+              "delay": "0",
+              "sessions": [
+          {"time": "11:00", "title": "La trama como mapa"},
+          {"time": "17:00", "title": "Escribir en la lengua de otra casa"},
+          {"time": "19:30", "title": "Apertura: primeras páginas en voz alta"}
+              ]
+            }'
+          ></include>
+          <include
+            src="./views/agenda-day.html"
+            locals='{
+              "weekday": "Viernes",
+              "date": "23",
+              "dateTime": "2027-04-23",
+              "delay": "80",
+              "sessions": [
+          {"time": "10:30", "title": "Leer en voz alta para corregir (I)"},
+          {"time": "17:00", "title": "Lo que un editor lee en la primera página"},
+          {"time": "19:30", "title": "Día del Libro: un minuto por persona"}
+              ]
+            }'
+          ></include>
+          <include
+            src="./views/agenda-day.html"
+            locals='{
+              "weekday": "Sábado",
+              "date": "24",
+              "dateTime": "2027-04-24",
+              "delay": "160",
+              "sessions": [
+          {"time": "10:30", "title": "Leer en voz alta para corregir (II)"},
+          {"time": "12:30", "title": "Finales que no cierran"},
+          {"time": "19:00", "title": "Fallo del concurso y lectura del relato ganador"}
+              ]
+            }'
+          ></include>
+          <include
+            src="./views/agenda-day.html"
+            locals='{
+              "weekday": "Domingo",
+              "date": "25",
+              "dateTime": "2027-04-25",
+              "delay": "240",
+              "sessions": [
+          {"time": "10:30", "title": "Microrrelato: escribir con lo que falta"},
+          {"time": "13:00", "title": "Cierre: la frase siguiente"}
+              ]
+            }'
+          ></include>
+        </ol>
+      </section>
     </main>
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script>
