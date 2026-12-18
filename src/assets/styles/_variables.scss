@@ -25,11 +25,12 @@
 
   --container-page: 72rem;
 
-  /* Animaciones del póster (PEC 2): entrada, círculos flotantes */
+  /* Animaciones del póster (PEC 2): entrada, círculos flotantes y cinta */
   --animate-poster-rise: poster-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
   --animate-poster-pop: poster-pop 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
   --animate-poster-float: poster-float 9s ease-in-out infinite;
   --animate-poster-float-fast: poster-float 6s ease-in-out infinite;
+  --animate-marquee-slide: marquee-slide 36s linear infinite;
 
   @keyframes poster-rise {
     from {
@@ -48,6 +49,12 @@
   @keyframes poster-float {
     50% {
       transform: translateY(-1.25rem);
+    }
+  }
+
+  @keyframes marquee-slide {
+    to {
+      transform: translateX(-50%);
     }
   }
 }

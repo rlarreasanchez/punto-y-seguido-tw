@@ -5,6 +5,7 @@
 
 import AOS from "aos";
 
+import { initMarquee } from "./marquee";
 import { initNav } from "./nav";
 import { initPoster } from "./poster";
 
@@ -20,5 +21,6 @@ AOS.init({
   disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
 });
 
+initMarquee();
 initNav();
 initPoster();
