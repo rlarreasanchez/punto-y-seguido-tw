@@ -276,6 +276,87 @@
           ></include>
         </ol>
       </section>
+      <section
+        class="@container overflow-hidden bg-coral text-ink"
+        id="concurso"
+        aria-labelledby="titulo-concurso"
+      >
+        <div
+          class="page-container flex flex-col items-center gap-10 py-18 @[56rem]:flex-row @[56rem]:justify-between @[56rem]:gap-16"
+        >
+          <div data-aos="fade-up">
+            <h2
+              class="mb-6 font-display text-[clamp(2.5rem,8cqi,5.5rem)] leading-none font-extrabold tracking-[-0.03em] text-balance"
+              id="titulo-concurso"
+            >
+              Tu relato puede acabar leído en voz alta
+            </h2>
+            <p
+              class="mb-8 text-[1.375rem] font-semibold"
+              data-countdown="2027-02-28"
+            >
+              Puedes presentar tu relato hasta el 28 de febrero de 2027.
+            </p>
+            <dl
+              class="mb-10 grid grid-cols-[repeat(auto-fit,minmax(13rem,1fr))] gap-x-6 gap-y-4"
+            >
+              <div class="border-t-2 border-ink pt-2">
+                <dt class="text-[0.9375rem] font-medium">Extensión</dt>
+                <dd
+                  class="font-display text-[1.375rem] leading-[1.2] font-bold tracking-[-0.01em]"
+                >
+                  Hasta 3.000 palabras
+                </dd>
+              </div>
+              <div class="border-t-2 border-ink pt-2">
+                <dt class="text-[0.9375rem] font-medium">Tema</dt>
+                <dd
+                  class="font-display text-[1.375rem] leading-[1.2] font-bold tracking-[-0.01em]"
+                >
+                  Libre e inédito
+                </dd>
+              </div>
+              <div class="border-t-2 border-ink pt-2">
+                <dt class="text-[0.9375rem] font-medium">Primer premio</dt>
+                <dd
+                  class="font-display text-[1.375rem] leading-[1.2] font-bold tracking-[-0.01em]"
+                >
+                  3.000 euros y antología
+                </dd>
+              </div>
+              <div class="border-t-2 border-ink pt-2">
+                <dt class="text-[0.9375rem] font-medium">Lectura</dt>
+                <dd
+                  class="font-display text-[1.375rem] leading-[1.2] font-bold tracking-[-0.01em]"
+                >
+                  Sin firma, por un jurado de tres
+                </dd>
+              </div>
+            </dl>
+          </div>
+          <picture
+            class="block aspect-square w-[min(70cqi,22rem)] flex-none overflow-hidden rounded-full bg-lime @[56rem]:w-[30cqi] @[56rem]:max-w-[26rem]"
+            data-aos="zoom-in"
+          >
+            <source
+              srcset="
+                ./assets/images/lomos.jpg?as=webp&width=500 500w,
+                ./assets/images/lomos.jpg?as=webp&width=900 900w
+              "
+              sizes="(min-width: 896px) 26rem, 70vw"
+              type="image/webp"
+            />
+            <img
+              class="block size-full object-cover mix-blend-multiply brightness-150 contrast-105 grayscale"
+              src="./assets/images/lomos.jpg?width=900"
+              alt="Lomos de libros antiguos encuadernados en tela"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+          </picture>
+        </div>
+      </section>
     </main>
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script>
