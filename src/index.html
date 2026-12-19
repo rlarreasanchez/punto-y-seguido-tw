@@ -357,6 +357,159 @@
           </picture>
         </div>
       </section>
+      <section
+        class="page-container @container pt-12"
+        aria-labelledby="titulo-galeria"
+        data-gallery
+      >
+        <h2
+          class="section-heading mb-10 max-w-[22ch] text-[clamp(2.25rem,7cqi,4.5rem)] leading-[1.2] tracking-[-0.03em] text-brand"
+          id="titulo-galeria"
+        >Papel, tinta y mesas de trabajo</h2
+        >
+        <div data-aos="fade-up">
+          <div class="overflow-hidden" data-gallery-viewport>
+            <div class="flex">
+              <figure class="shrink-0">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/pluma.jpg?as=webp&width=480 480w,
+                      ./assets/images/pluma.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="block aspect-4/3 h-auto w-full rounded-2xl object-cover"
+                    src="./assets/images/pluma.jpg?width=800"
+                    alt="Una pluma estilográfica escribiendo a mano sobre papel"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="pt-3 text-ink-soft">
+                  Escribir a mano, sin prisa
+                </figcaption>
+              </figure>
+              <figure class="shrink-0">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/lomos.jpg?as=webp&width=480 480w,
+                      ./assets/images/lomos.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="block aspect-4/3 h-auto w-full rounded-2xl object-cover"
+                    src="./assets/images/lomos.jpg?width=800"
+                    alt="Lomos de libros antiguos encuadernados en tela"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="pt-3 text-ink-soft">
+                  Libros que empezaron siendo una página
+                </figcaption>
+              </figure>
+              <figure class="shrink-0">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/biblioteca.jpg?as=webp&width=480 480w,
+                      ./assets/images/biblioteca.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="block aspect-4/3 h-auto w-full rounded-2xl object-cover"
+                    src="./assets/images/biblioteca.jpg?width=800"
+                    alt="Estanterías curvas de una biblioteca repletas de libros de colores"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="pt-3 text-ink-soft">
+                  Estanterías para perderse
+                </figcaption>
+              </figure>
+              <figure class="shrink-0">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/cuaderno.jpg?as=webp&width=480 480w,
+                      ./assets/images/cuaderno.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="block aspect-4/3 h-auto w-full rounded-2xl object-cover"
+                    src="./assets/images/cuaderno.jpg?width=800"
+                    alt="Un libro abierto con una pluma y un cuaderno con notas manuscritas sobre una mesa"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="pt-3 text-ink-soft">
+                  La mesa de trabajo, con el cuaderno abierto
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="mt-6 flex items-center justify-between gap-4">
+            <button
+              class="inline-flex size-12 cursor-pointer items-center justify-center rounded-full border-2 border-brand bg-transparent p-0 text-brand hover:bg-brand hover:text-surface focus-visible:outline-3 focus-visible:outline-offset-[3px] focus-visible:outline-brand disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-35 motion-safe:transition-[background-color,color,opacity] motion-safe:duration-350 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)]"
+              type="button"
+              aria-label="Imagen anterior"
+              data-gallery-prev
+            >
+              <svg
+                class="size-5"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M17 10H3M9 4l-6 6 6 6" />
+              </svg>
+            </button>
+            <div
+              class="flex flex-wrap items-center justify-center gap-2"
+              data-gallery-pagination
+            ></div>
+            <button
+              class="inline-flex size-12 cursor-pointer items-center justify-center rounded-full border-2 border-brand bg-transparent p-0 text-brand hover:bg-brand hover:text-surface focus-visible:outline-3 focus-visible:outline-offset-[3px] focus-visible:outline-brand disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-35 motion-safe:transition-[background-color,color,opacity] motion-safe:duration-350 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)]"
+              type="button"
+              aria-label="Imagen siguiente"
+              data-gallery-next
+            >
+              <svg
+                class="size-5"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M3 10h14M11 4l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script>

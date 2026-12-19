@@ -6,6 +6,7 @@
 import AOS from "aos";
 
 import { initCountdown } from "./countdown";
+import { initGallery } from "./gallery";
 import { initMarquee } from "./marquee";
 import { initNav } from "./nav";
 import { initPoster } from "./poster";
@@ -23,6 +24,7 @@ AOS.init({
 });
 
 initCountdown();
+initGallery();
 initMarquee();
 initNav();
 initPoster();
