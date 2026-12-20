@@ -1,8 +1,8 @@
 <article
-  class="card flex h-full flex-col overflow-hidden @min-[30rem]/speaker:flex-row"
+  class="card relative flex h-full flex-col overflow-hidden group-hover:-translate-y-1.5 motion-safe:transition-[translate] motion-safe:duration-350 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)] @min-[30rem]/speaker:flex-row"
 >
   <picture
-    class="relative block flex-none aspect-4/3 overflow-hidden bg-tint after:absolute after:-end-6 after:-bottom-6 after:size-24 after:scale-75 after:rounded-full after:bg-(--accent) @min-[30rem]/speaker:aspect-auto @min-[30rem]/speaker:basis-[42%]"
+    class="relative block flex-none aspect-4/3 overflow-hidden bg-tint after:absolute after:-end-6 after:-bottom-6 after:size-24 after:scale-75 after:rounded-full after:bg-(--accent) group-hover:after:scale-150 motion-safe:after:transition-[scale] motion-safe:after:duration-350 motion-safe:after:ease-[cubic-bezier(0.16,1,0.3,1)] @min-[30rem]/speaker:aspect-auto @min-[30rem]/speaker:basis-[42%]"
   >
     <source
       srcset="
@@ -13,7 +13,7 @@
       type="image/webp"
     />
     <img
-      class="block size-full object-cover object-[50%_20%]"
+      class="block size-full object-cover object-[50%_20%] [@media(hover:hover)]:grayscale [@media(hover:hover)]:contrast-105 group-hover:scale-106 group-hover:grayscale-0 group-hover:contrast-100 motion-safe:transition-[scale,filter] motion-safe:duration-350 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)]"
       src="./assets/images/{{ photo }}?width=720"
       alt="Retrato de {{ name }}"
       width="720"
@@ -30,7 +30,7 @@
     </h2>
     <p class="text-ink-soft">{{ bio }}</p>
     <p
-      class="rounded-xl bg-tint px-3 py-2 text-[0.9375rem] font-semibold text-brand-deep"
+      class="relative isolate rounded-xl bg-tint px-3 py-2 text-[0.9375rem] font-semibold text-brand-deep before:absolute before:inset-0 before:-z-10 before:rounded-xl before:bg-(--accent) before:opacity-0 group-hover:text-(--accent-ink) group-hover:before:opacity-100 motion-safe:before:transition-opacity motion-safe:before:duration-350 motion-safe:before:ease-[cubic-bezier(0.16,1,0.3,1)]"
     >
       {{ type }}: «{{ session }}»
     </p>
@@ -56,7 +56,7 @@
             <span class="lining-nums">{{ cal.day || '' }}</span>
           </if>
           <a
-            class="inline-grid size-9 place-items-center rounded-full bg-surface text-[0.9375rem] text-brand no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand pointer-coarse:size-11 forced-colors:border forced-colors:border-[LinkText]"
+            class="inline-grid size-9 place-items-center rounded-full bg-surface text-[0.9375rem] text-brand no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand hover:-translate-y-0.5 hover:bg-brand hover:text-surface active:translate-y-0 motion-safe:transition-[translate] motion-safe:duration-350 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)] pointer-coarse:size-11 forced-colors:border forced-colors:border-[LinkText]"
             href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text={{ encodeURIComponent('Punto y seguido: ' + cal.label).replace(/\(/g, '%28').replace(/\)/g, '%29') }}&amp;dates={{ encodeURIComponent(cal.dates) }}&amp;details={{ encodeURIComponent(cal.label + '. ' + name + '. Jornadas de escritura «Punto y seguido».').replace(/\(/g, '%28').replace(/\)/g, '%29') }}&amp;location={{ encodeURIComponent(cal.room + ', Soria') }}"
             target="_blank"
             rel="noopener"
@@ -66,7 +66,7 @@
               <path fill="currentColor" d="M500 261.8C500 403.3 403.1 504 260 504 122.8 504 12 393.2 12 256S122.8 8 260 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9c-88.3-85.2-252.5-21.2-252.5 118.2 0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9l-140.8 0 0-85.3 236.1 0c2.3 12.7 3.9 24.9 3.9 41.4z" /></svg
           ></a>
           <a
-            class="inline-grid size-9 place-items-center rounded-full bg-surface text-[0.9375rem] text-brand no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand pointer-coarse:size-11 forced-colors:border forced-colors:border-[LinkText]"
+            class="inline-grid size-9 place-items-center rounded-full bg-surface text-[0.9375rem] text-brand no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand hover:-translate-y-0.5 hover:bg-brand hover:text-surface active:translate-y-0 motion-safe:transition-[translate] motion-safe:duration-350 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)] pointer-coarse:size-11 forced-colors:border forced-colors:border-[LinkText]"
             href="./assets/calendar/{{ cal.ics }}.ics"
             download
             aria-label="Descargar archivo .ics (Apple, Outlook y otros)"

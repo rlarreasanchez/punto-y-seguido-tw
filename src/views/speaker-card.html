@@ -1,8 +1,8 @@
 <if condition="this.aos">
   <li
     id="{{ id }}"
-    class="@container/speaker target:*:outline-3 target:*:outline-offset-3 target:*:outline-brand"
-    style="--accent: var(--color-{{ accent }})"
+    class="group relative @container/speaker target:*:outline-3 target:*:outline-offset-3 target:*:outline-brand before:absolute before:inset-0 before:rounded-2xl before:opacity-0 before:shadow-[0_2px_4px_rgb(18_16_31/8%),0_24px_48px_rgb(59_33_224/18%)] hover:before:-translate-y-1.5 hover:before:opacity-100 motion-safe:before:transition-[opacity,translate] motion-safe:before:duration-350 motion-safe:before:ease-[cubic-bezier(0.16,1,0.3,1)]"
+    style="--accent: var(--color-{{ accent }}); --accent-ink: var(--color-{{ accent === 'brand' ? 'surface' : 'ink' }})"
     data-aos="{{ this.aos || '' }}"
     data-aos-delay="{{ this.delay || '' }}"
   >
@@ -15,8 +15,8 @@
 <else>
   <li
     id="{{ id }}"
-    class="@container/speaker target:*:outline-3 target:*:outline-offset-3 target:*:outline-brand"
-    style="--accent: var(--color-{{ accent }})"
+    class="group relative @container/speaker target:*:outline-3 target:*:outline-offset-3 target:*:outline-brand before:absolute before:inset-0 before:rounded-2xl before:opacity-0 before:shadow-[0_2px_4px_rgb(18_16_31/8%),0_24px_48px_rgb(59_33_224/18%)] hover:before:-translate-y-1.5 hover:before:opacity-100 motion-safe:before:transition-[opacity,translate] motion-safe:before:duration-350 motion-safe:before:ease-[cubic-bezier(0.16,1,0.3,1)]"
+    style="--accent: var(--color-{{ accent }}); --accent-ink: var(--color-{{ accent === 'brand' ? 'surface' : 'ink' }})"
   >
     <include
       src="./views/speaker-card-body.html"
