@@ -1,67 +1,105 @@
-# UOC Boilerplate
+<h1 align="center">Punto y seguido · Tailwind</h1>
 
-UOC Boilerplate is a starter template for the HTML and CSS Tools courses from the [Master's Program in Multimedia Applications](https://estudis.uoc.edu/ca/masters-universitaris/aplicacions-multimedia/presentacio) and the [Master's Program in Web App and Website Development](https://estudis.uoc.edu/ca/masters-universitaris/desenvolupament-llocs-aplicacions-web/presentacio) at the [Universitat Oberta de Catalunya](https://www.uoc.edu). It aims to provide a basic, modern frontend web development starter pack based on Parcel and including a Sass compiler, an ES6 transpiler, minifiers, an image transformer, and development tools.
+<p align="center">
+  Versión <em>utility-first</em> del sitio de <strong>Punto y seguido</strong>, unas jornadas y concurso literario, creada para la PEC 3 de <em>Herramientas HTML y CSS II</em> (UOC).
+</p>
 
-This is the 3.x version of UOC Boilerplate, available since the UOC 2020-2 semester.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4">
+  <img src="https://img.shields.io/badge/Sass-CC6699?logo=sass&logoColor=white" alt="Sass">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Parcel-21374B?logo=parcel&logoColor=white" alt="Parcel">
+</p>
 
-## Requirements
+---
 
-[Node.js](http://nodejs.org/) >= 18.x
+Este proyecto recrea la Portada y la página de Ponentes de [Punto y seguido](https://github.com/rlarreasanchez/punto-y-seguido) (PEC 2) con el paradigma _utility-first_ de [Tailwind CSS v4](https://tailwindcss.com). Es la PEC 3 de la asignatura Herramientas HTML y CSS II del [Máster Universitario en Desarrollo de Sitios y Aplicaciones Web](https://estudis.uoc.edu/es/masters-universitarios/desarrollo-sitios-aplicaciones-web/presentacion) de la [UOC](https://www.uoc.edu).
 
-## Getting started
+El proyecto parte del [UOC Boilerplate](https://github.com/uoc-advanced-html-css/uoc-boilerplate) (Parcel + Sass). A diferencia de la PEC 2, no usa Bootstrap ni Stylelint: la maquetación se hace con clases de utilidad directamente en el HTML.
 
-Clone this repository with `git clone`, or download a .zip file using the top right green button.
+## Páginas
 
-Using the Terminal, navigate to the project folder and run `npm install`.
+| Página   | Archivo             | Contenido                                                                                                  |
+| -------- | ------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Portada  | `src/index.html`    | Póster de presentación con cinta de texto, agenda por días, banda del concurso con cuenta atrás y galería. |
+| Ponentes | `src/ponentes.html` | Retícula de tarjetas de ponente y guía para elegir ponente según dónde se atasca el texto.                  |
 
-## Features
+## Características
 
-- Uses [Parcel v2](https://parceljs.org) module bundler.
-- NPM scripts for fast development and production build (see Commands below).
+- **Tailwind CSS v4** integrado en Parcel con `@tailwindcss/postcss` (`.postcssrc`) e importado desde Sass, con `@source` para analizar los HTML de `src/`.
+- **Tema propio** con `@theme` (`_variables.scss`): solo existe la paleta de la PEC 2 (`brand`, `lime`, `coral`, `paper`, `ink`…), sus dos familias tipográficas, los _breakpoints_ `sm`, `md` y `lg`, el ancho de página y las animaciones del póster.
+- **Capas de cascada** (`theme, base, vendor, components, utilities`): los estilos de AOS y Swiper van en `vendor`, por debajo de las utilidades.
+- **Clases extraídas con `@apply`** (`_components.scss`) solo para los patrones repetidos: `card`, `page-container`, `section-heading` y `link-arrow`.
+- **Componentes con `posthtml-include` y _locals_** (`src/views/`): `poster-link`, `agenda-day`, `speaker-card` y `speaker-card-body`, además de la cabecera, el pie y el logotipo compartidos.
+- **Container queries** (`@container`, `@[56rem]:`) para que la agenda, las tarjetas de ponente y la guía se adapten al espacio de su contenedor y no al de la ventana.
+- **Galería de la portada** con Swiper (`gallery.js`) y **cuenta atrás** del concurso (`countdown.js`); sin JavaScript queda la fecha escrita en el HTML.
+- **Añadir al calendario**: archivos `.ics` de cada sesión en `src/assets/calendar/`.
+- **Movimiento**: AOS al hacer scroll, póster con entrada escalonada y cinta de texto con pausa (`marquee.js`, `poster.js`), y efectos hover que animan solo `transform`, `opacity` y `filter`. Todo respeta `prefers-reduced-motion` con las variantes `motion-safe:`.
+- **Cabecera responsive**: menú horizontal desde `md` y botón hamburguesa por debajo; `nav.js` marca la página actual.
+- Tipografías autoalojadas con Fontsource (Bricolage Grotesque y Schibsted Grotesk).
+- Transpilación y minificación de CSS, HTML y JS con Parcel, y transformación de imágenes con `sharp`.
 
-### Stylesheets
+## Dependencias
 
-- [Sass/SCSS](https://sass-lang.com) to CSS compilation (`@parcel/transformer-sass`).
-- Transpilation of modern CSS synthax to support older bvrowsers, based on `browserslist`, including vendor prefixing and synthax lowering, with [PostCSS](https://postcss.org/) (`@parcel/transformer-postcss`).
-- Minification and optimization of CSS files on production builds with [`lightningcss`](https://github.com/parcel-bundler/lightningcss) (`@parcel/optimizer-css`).
+- **Tailwind CSS v4** y **@tailwindcss/postcss**: framework de utilidades y su plugin de PostCSS.
+- **AOS**: animaciones de aparición al hacer scroll.
+- **Swiper**: carrusel de la galería de la portada.
+- **@fontsource-variable**: Bricolage Grotesque y Schibsted Grotesk autoalojadas.
+- **posthtml-include**: parciales HTML con _locals_.
 
-### HTML
+## Requisitos
 
-- Minification and optimization of CSS files on production builds [`htmlnano`](https://github.com/posthtml/htmlnano) (`@parcel/optimizer-htmlnano`).
-- [PostHTML](https://github.com/posthtml/posthtml) (`@parcel/transformer-posthtml`) features:
-  - Include partial HTML files with [`posthtml-include`](https://github.com/posthtml/posthtml-include).
+[Node.js](https://nodejs.org/) >= 18 (el archivo `.nvmrc` indica la versión usada en desarrollo).
 
-### Scripts
+## Puesta en marcha
 
-- Transpilation of modern JavaScript synthax to support older browsers, based on `browserslist`, with with [Babel](https://babeljs.io/) (`@parcel/transformer-babel`).
-- Minification and optimization of JS code with [SWC](https://swc.rs/) (`@parcel/optimizer-swc`).
+```bash
+git clone https://github.com/rlarreasanchez/punto-seguido-tw.git
+cd punto-seguido-tw
+npm install
+npm run dev
+```
 
-### Images
+El servidor de desarrollo se abre en <http://localhost:8123> con recarga automática.
 
-- Image transformation with [`sharp`](https://sharp.pixelplumbing.com/) ([`@parcel/transformer-image`](https://parceljs.org/recipes/image/)).
+## Comandos
 
-### Development
+| Comando         | Descripción                                                            |
+| --------------- | ---------------------------------------------------------------------- |
+| `npm run dev`   | Limpia cachés y arranca el servidor de desarrollo con recarga en vivo. |
+| `npm run build` | Genera la versión optimizada en `dist/`, lista para publicar.          |
+| `npm run clean` | Elimina `dist/` y las carpetas de caché.                               |
+| `npm test`      | Muestra un mensaje si el entorno funciona correctamente.               |
 
-- Development server launch and live reloading on file changes.
-- Friendly error reporting.
+## Estructura
 
-## How to use this boilerplate
+```text
+src/
+├── index.html · ponentes.html
+├── views/                 # Parciales y componentes (header, footer, logo, poster-link, agenda-day, speaker-card…)
+└── assets/
+    ├── calendar/          # Archivos .ics de cada sesión
+    ├── images/
+    ├── scripts/           # main.js · countdown · gallery · marquee · nav · poster
+    └── styles/
+        ├── main.scss      # Punto de entrada
+        ├── _dependencies.scss   # Capas, Tailwind, fuentes, AOS y Swiper
+        ├── _variables.scss      # Tema de Tailwind (@theme)
+        ├── _base.scss
+        └── components/    # Clases extraídas con @apply
+```
 
-Content lives inside the `src/` folder. If you do not want to change the configuration or are unsure about what you are doing, do not edit files outside the `src/` folder.
+Todo el contenido vive en `src/`; `dist/` se genera al compilar y no se versiona.
 
-Always run the following commands during the development stage and for production builds. Please note that it is expected that all projects built with this boilerplate are compiled using `npm run build` before they are published.
+## Despliegue
 
-### Commands
+Ejecuta `npm run build` y publica el contenido de `dist/`. En [Netlify](https://www.netlify.com) usa `npm run build` como comando de build y `dist` como directorio de publicación.
 
-| Command         | Description                                                                                                                                                                                                                                                                                                                                                         |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`   | Runs a local web server for development and opens the browser to display it. Automatically compiles styles and scripts whenever a file in `src/` is changed, and live reloads the browser. This is what _must be run_ on the development stage.                                                                                                                     |
-| `npm run build` | Compiles and minifies and optimizes the files in the assets folder. The generated compiled and optimized files are located in the `dist/` folder. This is what _must be run_ before publishing the project. This is also the build command to be run by external deployment services such as Netlify. The publishable files are then located in the `dist/` folder. |
-| `npm run clean` | Deletes the current `/dist` folder and cache folders.                                                                                                                                                                                                                                                                                                               |
-| `npm run test`  | Displays a success message if everything is working as expected.                                                                                                                                                                                                                                                                                                    |
+- Repositorio: <https://github.com/rlarreasanchez/punto-seguido-tw>
+- Sitio publicado: <https://punto-seguido-tw.netlify.app>
+- Proyecto original (PEC 2): <https://github.com/rlarreasanchez/punto-y-seguido>
 
-## Need help? / Want to help out?
+## Créditos y licencia
 
-Feel free to create a [new issue](https://github.com/uoc-advanced-html-css/uoc-boilerplate/issues/new/) or drop me a line at jorditarrida@uoc.edu.
-
-Are you using this Boilerplate for your projects or for educational purposes? I would love to hear about it!
+Proyecto desarrollado por Rafael Larrea a partir del UOC Boilerplate de Jordi Tarrida, publicado bajo licencia MIT. Este proyecto se distribuye también bajo licencia MIT.
