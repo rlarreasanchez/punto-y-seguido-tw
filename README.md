@@ -99,7 +99,7 @@ Todo el contenido vive en `src/`; `dist/` se genera al compilar y no se versiona
 Ejecuta `npm run build` y publica el contenido de `dist/`. En [Netlify](https://www.netlify.com) usa `npm run build` como comando de build y `dist` como directorio de publicación.
 
 - Repositorio: <https://github.com/rlarreasanchez/punto-y-seguido-tw>
-- Sitio publicado: <https://punto-seguido-tw.netlify.app>
+- Sitio publicado: <https://symphonious-raindrop-8d3691.netlify.app>
 - Proyecto original (PEC 2): <https://github.com/rlarreasanchez/punto-y-seguido>
 
 ## Créditos y licencia

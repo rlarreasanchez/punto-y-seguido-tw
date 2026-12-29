@@ -36,7 +36,7 @@
   "bugs": {
     "url": "https://github.com/rlarreasanchez/punto-y-seguido-tw/issues"
   },
-  "homepage": "https://punto-seguido-tw.netlify.app/",
+  "homepage": "https://symphonious-raindrop-8d3691.netlify.app/",
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
     "@tailwindcss/postcss": "^4.3.5",
