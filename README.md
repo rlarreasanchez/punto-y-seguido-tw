@@ -24,6 +24,7 @@ El proyecto parte del [UOC Boilerplate](https://github.com/uoc-advanced-html-css
 | -------- | ------------------- | ---------------------------------------------------------------------------------------------------------- |
 | Portada  | `src/index.html`    | Póster de presentación con cinta de texto, agenda por días, banda del concurso con cuenta atrás y galería. |
 | Ponentes | `src/ponentes.html` | Retícula de tarjetas de ponente y guía para elegir ponente según dónde se atasca el texto.                  |
+| IA       | `src/ia.html`       | Página generada con una herramienta de IA a partir de un diseño, con sus propios estilos en `ia.css`.      |
 
 ## Características
 
@@ -76,7 +77,7 @@ El servidor de desarrollo se abre en <http://localhost:8123> con recarga automá
 
 ```text
 src/
-├── index.html · ponentes.html
+├── index.html · ponentes.html · ia.html
 ├── views/                 # Parciales y componentes (header, footer, logo, poster-link, agenda-day, speaker-card…)
 └── assets/
     ├── calendar/          # Archivos .ics de cada sesión
@@ -84,6 +85,7 @@ src/
     ├── scripts/           # main.js · countdown · gallery · marquee · nav · poster
     └── styles/
         ├── main.scss      # Punto de entrada
+        ├── ia.css         # Estilos de la página generada con IA
         ├── _dependencies.scss   # Capas, Tailwind, fuentes, AOS y Swiper
         ├── _variables.scss      # Tema de Tailwind (@theme)
         ├── _base.scss
