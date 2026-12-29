@@ -56,8 +56,8 @@ El proyecto parte del [UOC Boilerplate](https://github.com/uoc-advanced-html-css
 ## Puesta en marcha
 
 ```bash
-git clone https://github.com/rlarreasanchez/punto-seguido-tw.git
-cd punto-seguido-tw
+git clone https://github.com/rlarreasanchez/punto-y-seguido-tw.git
+cd punto-y-seguido-tw
 npm install
 npm run dev
 ```
@@ -98,7 +98,7 @@ Todo el contenido vive en `src/`; `dist/` se genera al compilar y no se versiona
 
 Ejecuta `npm run build` y publica el contenido de `dist/`. En [Netlify](https://www.netlify.com) usa `npm run build` como comando de build y `dist` como directorio de publicación.
 
-- Repositorio: <https://github.com/rlarreasanchez/punto-seguido-tw>
+- Repositorio: <https://github.com/rlarreasanchez/punto-y-seguido-tw>
 - Sitio publicado: <https://punto-seguido-tw.netlify.app>
 - Proyecto original (PEC 2): <https://github.com/rlarreasanchez/punto-y-seguido>
 

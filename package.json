@@ -27,14 +27,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/rlarreasanchez/punto-seguido-tw.git"
+    "url": "git+https://github.com/rlarreasanchez/punto-y-seguido-tw.git"
   },
   "author": {
     "name": "Rafael Larrea"
   },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/rlarreasanchez/punto-seguido-tw/issues"
+    "url": "https://github.com/rlarreasanchez/punto-y-seguido-tw/issues"
   },
   "homepage": "https://punto-seguido-tw.netlify.app/",
   "devDependencies": {
